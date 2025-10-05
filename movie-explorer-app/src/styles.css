@@ -1,0 +1,32 @@
+:root {
+  --bg: #f7f7f8;
+  --fg: #111;
+  --card: #fff;
+  --muted: #6b7280;
+  --border: #e5e7eb;
+  --accent: #111;
+}
+.dark {
+  --bg: #0b0b0d;
+  --fg: #f1f5f9;
+  --card: #111217;
+  --muted: #9aa4b2;
+  --border: #1f2430;
+  --accent: #f1f5f9;
+}
+* { box-sizing: border-box; }
+body { margin: 0; background: var(--bg); color: var(--fg); font-family: ui-sans-serif, system-ui, -apple-system, Segoe UI, Roboto, Ubuntu, Cantarell, Arial; }
+header { background: var(--card); border-bottom: 1px solid var(--border); position: sticky; top: 0; z-index: 10; }
+nav { max-width: 1100px; margin: 0 auto; display: flex; gap: 12px; padding: 12px 16px; align-items: center; }
+nav a { color: var(--fg); text-decoration: none; padding: 6px 10px; border-radius: 999px; }
+nav a.active { background: var(--accent); color: var(--bg); }
+.spacer { flex: 1; }
+.btn { padding: 8px 12px; border: 1px solid var(--border); background: var(--accent); color: var(--bg); border-radius: 8px; cursor: pointer; }
+main { max-width: 1100px; margin: 24px auto; padding: 0 16px; }
+.card { background: var(--card); border: 1px solid var(--border); border-radius: 12px; padding: 16px; box-shadow: 0 1px 2px rgba(0,0,0,0.05); }
+.grid { display: grid; grid-template-columns: repeat(auto-fill, minmax(220px, 1fr)); gap: 16px; }
+.title { margin: 0 0 8px; font-size: 18px; }
+.muted { color: var(--muted); }
+.img { width: 100%; height: 300px; object-fit: cover; border-radius: 10px; background: #ddd; }
+.searchbar { display: flex; gap: 8px; margin-bottom: 16px; }
+.searchbar input { flex: 1; padding: 10px 12px; border: 1px solid var(--border); background: var(--bg); color: var(--fg); border-radius: 8px; }
